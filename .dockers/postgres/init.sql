@@ -1,0 +1,1 @@
+CREATE DATABASE go_course_user;

@@ -1,0 +1,22 @@
+services:
+  postgres-db:
+    platform: linux/amd64
+    container_name: go-course-user
+    image: postgres:18
+
+    build:
+      context: ./.dockers/postgres/
+      dockerfile: Dockerfile
+
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: go_course_user
+
+    ports:
+      - "5434:5432"
+
+    volumes:
+      - ./.dockers/postgres/init.sql:/docker-entrypoint-initdb.d/init.sql
+
+    restart: unless-stopped
