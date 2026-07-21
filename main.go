@@ -6,8 +6,8 @@ import (
 	"net/http"
 	"os"
 
-	"github.com/OmarLP/gocourse_user/bootstrap"
 	"github.com/OmarLP/gocourse_user/internal/user"
+	"github.com/OmarLP/gocourse_user/pkg/bootstrap"
 
 	"github.com/joho/godotenv"
 )
